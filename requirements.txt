@@ -1,0 +1,12 @@
+numpy
+pandas
+xarray>=2024.10
+scipy
+h5netcdf
+holoviews>=1.18.0
+bokeh>=3.0.0
+ramantools>=0.6.0
+rhkpy>=1.3.0
+requests>=2.31.0
+pillow
+jupyter

@@ -1,0 +1,5 @@
+# source data, downloaded from Zenodo by the notebooks
+data/
+.ipynb_checkpoints/
+.DS_Store
+CLAUDE.md
